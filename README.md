@@ -20,4 +20,4 @@ export CPPFLAGS="-I$(brew --prefix tcl-tk)/include"
 export PKG_CONFIG_PATH="$(brew --prefix tcl-tk)/lib/pkgconfig"
 ```
 
-MIT License: <http://lasy.fwh.is/mit_license>.
+MIT License: <https://lasy.fwh.is/mit_license>.
